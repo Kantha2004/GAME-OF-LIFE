@@ -1,0 +1,12 @@
+#app {
+    width: 100svw;
+    height: 100svh;
+    position: relative;
+    background-color: #0c0c0c;
+    overflow: hidden;
+}
+
+#grid-canvas {
+    height: 100%;
+    width: 100%;
+}

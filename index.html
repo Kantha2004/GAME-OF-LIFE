@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="public/style.css" />
+    <title>Vite + TS</title>
+    <script defer type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <div id="app" class="relative">
+        <canvas id="grid-canvas">
+        </canvas>
+        <button id="start-button"
+        class="absolute min-w-[180px] bottom-[5rem] p-4 font-bold text-xl rounded z-10 bg-[#4e4e4e] left-1/2 -translate-x-1/2 cursor-pointer">
+          Start Game
+        </button>
+    </div>
+  </body>
+</html>
